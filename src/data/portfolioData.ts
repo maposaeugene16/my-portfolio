@@ -3,7 +3,7 @@ export interface Project {
   slug: string;
   title: string;
   tagline: string;
-  category: "Healthcare & Web Platforms" | "Fintech & Web Systems" | "Full-Stack & Geolocation" | "Campus & Enterprise Systems" | "Systems & Utilities";
+  category: "Healthcare & Web Platforms" | "Commercial & Event Platforms" | "Fintech & Web Systems" | "Full-Stack & Geolocation" | "Campus & Enterprise Systems" | "Systems & Utilities";
   featured: boolean;
   status: "Live on Vercel" | "Hackathon Solution" | "University Platform" | "Active";
   metrics: { label: string; value: string }[];
@@ -197,6 +197,56 @@ export const PORTFOLIO_DATA = {
       ],
       techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Vercel", "WhatsApp API"],
       githubUrl: "https://github.com/maposaeugene16/medication-website-alpha"
+    },
+    {
+      id: "nust-technovation",
+      slug: "nust-technovation-booking-system",
+      title: "NUST Technovation Centre Booking System",
+      tagline: "Live resource booking, Innovation Hub, interactive campus floor-plan mapping, and QR credential verification platform for NUST.",
+      category: "Campus & Enterprise Systems",
+      featured: true,
+      status: "Live on Vercel",
+      badge: "Live Campus Platform",
+      liveUrl: "https://nust-technovation.vercel.app",
+      metrics: [
+        { label: "Deployment", value: "Vercel Live" },
+        { label: "Access Control", value: "RBAC + Supabase" },
+        { label: "QR & PDF", value: "ZXing + jsPDF" }
+      ],
+      overview: "Production resource booking and innovation management web platform for the NUST Technovation Centre (Prof. Makhurane Building, Bulawayo). Enables students, lecturers, and administrators to reserve computer labs, study rooms, and specialized equipment with real-time availability checks, role-based access control, interactive OpenStreetMap and floor-plan navigation, blog updates, and in-browser QR/PDF verification.",
+      highlights: [
+        "Deployed live on Vercel with SPA routing and Supabase cloud authentication & database",
+        "Role-based access control (Admin, Lecturer, Student) with protected booking and IBD portal routes",
+        "Interactive live OpenStreetMap location view and Technovation Centre floor-plan room layout",
+        "In-browser camera QR code scanning (react-zxing) and client-side PDF exports (jsPDF)"
+      ],
+      techStack: ["TypeScript", "React", "Vite", "Supabase", "Leaflet Maps", "jsPDF", "QR Scanner (ZXing)", "Tailwind CSS", "Vercel"],
+      githubUrl: "https://github.com/maposaeugene16/NUST-Technovation-"
+    },
+    {
+      id: "js-events",
+      slug: "js-events-bulawayo",
+      title: "JS Events — Decor, Catering & Equipment Hire",
+      tagline: "Full-featured event styling, equipment hire cart, and interactive WhatsApp quotation platform in Bulawayo.",
+      category: "Commercial & Event Platforms",
+      featured: true,
+      status: "Live on Vercel",
+      badge: "Live Commercial Platform",
+      liveUrl: "https://js-events-lime.vercel.app",
+      metrics: [
+        { label: "Deployment", value: "Vercel Live" },
+        { label: "Framework", value: "Next.js 14" },
+        { label: "Quote Engine", value: "Cart + WhatsApp" }
+      ],
+      overview: "Production commercial web platform engineered for JS Events in Nkulumane 12, Bulawayo. Showcases wedding, lobola, corporate, graduation, and memorial decor alongside gourmet catering menus, an interactive equipment hire catalog with quantity cart and bulk presets, a curated event gallery, and a dynamic quotation calculator that dispatches structured booking inquiries directly via WhatsApp.",
+      highlights: [
+        "Deployed live on Vercel with Next.js 14 App Router, SEO OpenGraph metadata, and optimized gallery media",
+        "Interactive equipment hire catalog with category filters, direct numeric input, bulk preset buttons, and itemized hire cart",
+        "Custom quotation calculator capturing event type, guest count, date, location, and selected packages with one-click WhatsApp dispatch",
+        "Responsive gallery slideshow and localized service coverage across Bulawayo and Greater Matabeleland"
+      ],
+      techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Lucide Icons", "Vercel", "WhatsApp API"],
+      githubUrl: "https://github.com/maposaeugene16/js-events"
     },
     {
       id: "industry-hub",

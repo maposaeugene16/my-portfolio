@@ -12,6 +12,7 @@ export default function ProjectsSection() {
   const categories = [
     "All",
     "Healthcare & Web Platforms",
+    "Commercial & Event Platforms",
     "Campus & Enterprise Systems",
     "Full-Stack & Geolocation",
     "Fintech & Web Systems",
@@ -36,7 +37,7 @@ export default function ProjectsSection() {
               Software Engineering Projects
             </h2>
             <p className="text-slate-400 text-base max-w-2xl mt-2">
-              Full-stack software applications and healthcare platforms built with Next.js 14, React, TypeScript, Leaflet maps, WebRTC, and PostgreSQL / Supabase, hosted on Vercel.
+              Full-stack software applications, healthcare, commercial, and university platforms built with Next.js 14, React, TypeScript, Leaflet maps, WebRTC, and PostgreSQL / Supabase, hosted on Vercel.
             </p>
           </div>
 
@@ -48,6 +49,12 @@ export default function ProjectsSection() {
                 onClick={() => {
                   soundFx.playClick();
                   setSelectedCategory(cat);
+                  const nextFiltered = cat === "All"
+                    ? PORTFOLIO_DATA.projects
+                    : PORTFOLIO_DATA.projects.filter(p => p.category === cat);
+                  if (nextFiltered.length > 0 && (!activeProject || !nextFiltered.some(p => p.id === activeProject.id))) {
+                    setActiveProject(nextFiltered[0]);
+                  }
                 }}
                 className={`px-3.5 py-1.5 rounded-xl text-xs font-mono transition-all duration-150 border ${
                   selectedCategory === cat

@@ -68,7 +68,7 @@ export default function CommandPalette({
     },
     {
       id: "projects",
-      label: "Browse Live Vercel Healthcare Apps & GitHub Projects",
+      label: "Browse Live Vercel Apps & GitHub Projects",
       category: "Navigation",
       icon: <Briefcase className="w-4 h-4 text-purple-400" />,
       run: () => {

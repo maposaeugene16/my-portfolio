@@ -85,29 +85,53 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
 
 ## 🚀 Featured Software Projects & Live Deployments
 
-1. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
+1. **🏥 Femora Women’s Clinic Platform**:
+   - **Live Deployment**: [femora-women-clinic.vercel.app](https://femora-women-clinic.vercel.app)
+   - **Repository**: [`maposaeugene16/femora-women-clinic`](https://github.com/maposaeugene16/femora-women-clinic)
+   - **Stack**: Next.js 14, React, TypeScript, Tailwind CSS, Vercel, WhatsApp API
+   - **Overview**: Production women's healthcare web platform providing clinical service discovery, doctor consultation booking, ultrasound scheduling, and nationwide consultation routing.
+
+2. **🩺 Aura Men & Women’s Clinic**:
+   - **Live Deployment**: [medication-website-alpha.vercel.app](https://medication-website-alpha.vercel.app)
+   - **Repository**: [`maposaeugene16/medication-website-alpha`](https://github.com/maposaeugene16/medication-website-alpha)
+   - **Stack**: Next.js 14, React, TypeScript, Tailwind CSS, Vercel, WhatsApp API
+   - **Overview**: Confidential medical consultation and pharmaceutical inquiry platform serving Bulawayo suburbs with direct WhatsApp telehealth triage.
+
+3. **🏛️ NUST Technovation Centre Booking System**:
+   - **Live Deployment**: [nust-technovation.vercel.app](https://nust-technovation.vercel.app)
+   - **Repository**: [`maposaeugene16/NUST-Technovation-`](https://github.com/maposaeugene16/NUST-Technovation-)
+   - **Stack**: TypeScript, React, Vite, Supabase, Leaflet Maps, jsPDF, QR Scanner (ZXing), Tailwind CSS
+   - **Overview**: Resource booking and Innovation Hub platform for NUST's Technovation Centre featuring RBAC, interactive campus floor-plan mapping, and QR/PDF credential verification.
+
+4. **🎉 JS Events — Decor, Catering & Equipment Hire**:
+   - **Live Deployment**: [js-events-lime.vercel.app](https://js-events-lime.vercel.app)
+   - **Repository**: [`maposaeugene16/js-events`](https://github.com/maposaeugene16/js-events)
+   - **Stack**: Next.js 14, React, TypeScript, Tailwind CSS, Lucide Icons, Vercel, WhatsApp API
+   - **Overview**: Commercial event styling, equipment hire cart, gourmet catering showcase, and interactive WhatsApp quotation calculator serving Bulawayo and Greater Matabeleland.
+
+5. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
    - **Live Deployment**: [course-shop-industry-hub-5tdz.vercel.app](https://course-shop-industry-hub-5tdz.vercel.app)
    - **Repository**: [`Eugene-maposa/course-shop-industry-hub`](https://github.com/Eugene-maposa/course-shop-industry-hub) (and `maposaeugene16/industry-hub`)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Radix UI, Zod schema validation
    - **Overview**: Eugene's official NUST Computer Science Final Year Project, bridging academic coursework with practical technical competencies and industry placement.
 
-2. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
+6. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
    - **Live Deployment**: [citycasuallink-au82.vercel.app](https://citycasuallink-au82.vercel.app)
    - **Repository**: [`maposaeugene16/citycasuallink`](https://github.com/maposaeugene16/citycasuallink) (and `Eugene-maposa/maps-joblink`)
    - **Stack**: TypeScript, React, LiveKit WebRTC, Leaflet Maps, Supabase, Tailwind CSS
    - **Overview**: Real-time casual employment routing and video interview web platform with turn-by-turn route planning and low-latency audio/video calling.
 
-3. **💳 ZIMSCORE Web Platform (Featured in CV)**:
+7. **💳 ZIMSCORE Web Platform (Featured in CV)**:
    - **Repository**: [`Eugene-maposa/zimscore-fintech`](https://github.com/Eugene-maposa/zimscore-fintech)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Vitest
    - **Overview**: Deployed to a Vercel domain, taking a credit scoring and risk evaluation solution from development into an online production environment.
 
-4. **🎓 NUST Tech Hub & Innovation Portal**:
+8. **🎓 NUST Tech Hub & Innovation Portal**:
    - **Repository**: [`maposaeugene16/nust-tech-hub`](https://github.com/maposaeugene16/nust-tech-hub)
    - **Stack**: TypeScript, React, Supabase, jsPDF, QR Scanner (`react-zxing`), Tailwind CSS
    - **Overview**: Campus technology directory with in-browser camera QR code verification and client-side PDF credential generation.
 
-5. **🛡️ Sentinel Node**:
+9. **🛡️ Sentinel Node**:
    - **Repository**: [`maposaeugene16/sentinel-node`](https://github.com/maposaeugene16/sentinel-node)
    - **Stack**: Node.js, TypeScript, Express, REST APIs
    - **Overview**: Lightweight backend systems health and endpoint uptime inspection utility.
