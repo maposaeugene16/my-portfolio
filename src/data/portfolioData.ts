@@ -3,7 +3,7 @@ export interface Project {
   slug: string;
   title: string;
   tagline: string;
-  category: "Healthcare & Web Platforms" | "Commercial & Event Platforms" | "Fintech & Web Systems" | "Full-Stack & Geolocation" | "Campus & Enterprise Systems" | "Systems & Utilities";
+  category: "Healthcare & Web Platforms" | "Commercial & Event Platforms" | "Civic & Community Platforms" | "Fintech & Web Systems" | "Full-Stack & Geolocation" | "Campus & Enterprise Systems" | "Systems & Utilities";
   featured: boolean;
   status: "Live on Vercel" | "Hackathon Solution" | "University Platform" | "Active";
   metrics: { label: string; value: string }[];
@@ -247,6 +247,31 @@ export const PORTFOLIO_DATA = {
       ],
       techStack: ["Next.js 14", "React", "TypeScript", "Tailwind CSS", "Lucide Icons", "Vercel", "WhatsApp API"],
       githubUrl: "https://github.com/maposaeugene16/js-events"
+    },
+    {
+      id: "jci-khumalo",
+      slug: "jci-khumalo-platform",
+      title: "JCI Khumalo — Local Chapter Software Platform",
+      tagline: "Civic leadership portal, member hub, and back-office operations platform for JCI Khumalo in Bulawayo, Zimbabwe.",
+      category: "Civic & Community Platforms",
+      featured: true,
+      status: "Live on Vercel",
+      badge: "Live Civic Platform",
+      liveUrl: "https://jci-khumalo-2.vercel.app",
+      metrics: [
+        { label: "Deployment", value: "Vercel Live" },
+        { label: "Framework", value: "SvelteKit 2 / Svelte 5" },
+        { label: "Data & Auth", value: "SQLite + RBAC" }
+      ],
+      overview: "Full-stack local chapter web portal, member hub, and administrative back-office platform built for JCI Khumalo (Bulawayo, Zimbabwe). Combines public storytelling (programs, projects, events, news, gallery, and contact) with authenticated Member Hub and Board President Admin workflows backed by REST API routes, SQLite persistence, role-based access control, and JCI Brand Guidelines v1.4 design compliance.",
+      highlights: [
+        "Deployed live on Vercel via @sveltejs/adapter-vercel with Svelte 5, SvelteKit, and Tailwind CSS v4",
+        "Role-based Member Hub (/dashboard) and Board Admin Back Office (/admin) with protected server routes",
+        "SQLite (node:sqlite) persistence powering chapter projects, events, news, gallery, and membership APIs",
+        "Automated API, database, authentication, and RBAC test suite alongside svelte-check type verification"
+      ],
+      techStack: ["Svelte 5", "SvelteKit", "TypeScript", "Tailwind CSS v4", "SQLite", "Vercel"],
+      githubUrl: "https://github.com/maposaeugene16/jci-khumalo"
     },
     {
       id: "industry-hub",

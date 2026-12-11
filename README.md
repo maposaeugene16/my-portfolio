@@ -109,29 +109,35 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
    - **Stack**: Next.js 14, React, TypeScript, Tailwind CSS, Lucide Icons, Vercel, WhatsApp API
    - **Overview**: Commercial event styling, equipment hire cart, gourmet catering showcase, and interactive WhatsApp quotation calculator serving Bulawayo and Greater Matabeleland.
 
-5. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
+5. **🌍 JCI Khumalo — Local Chapter Software Platform**:
+   - **Live Deployment**: [jci-khumalo-2.vercel.app](https://jci-khumalo-2.vercel.app)
+   - **Repository**: [`maposaeugene16/jci-khumalo`](https://github.com/maposaeugene16/jci-khumalo)
+   - **Stack**: Svelte 5, SvelteKit, TypeScript, Tailwind CSS v4, SQLite, Vercel
+   - **Overview**: Local chapter web portal, member hub, and role-based admin operations platform for JCI Khumalo (Bulawayo, Zimbabwe) built to JCI Brand Guidelines v1.4.
+
+6. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
    - **Live Deployment**: [course-shop-industry-hub-5tdz.vercel.app](https://course-shop-industry-hub-5tdz.vercel.app)
    - **Repository**: [`Eugene-maposa/course-shop-industry-hub`](https://github.com/Eugene-maposa/course-shop-industry-hub) (and `maposaeugene16/industry-hub`)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Radix UI, Zod schema validation
    - **Overview**: Eugene's official NUST Computer Science Final Year Project, bridging academic coursework with practical technical competencies and industry placement.
 
-6. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
+7. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
    - **Live Deployment**: [citycasuallink-au82.vercel.app](https://citycasuallink-au82.vercel.app)
    - **Repository**: [`maposaeugene16/citycasuallink`](https://github.com/maposaeugene16/citycasuallink) (and `Eugene-maposa/maps-joblink`)
    - **Stack**: TypeScript, React, LiveKit WebRTC, Leaflet Maps, Supabase, Tailwind CSS
    - **Overview**: Real-time casual employment routing and video interview web platform with turn-by-turn route planning and low-latency audio/video calling.
 
-7. **💳 ZIMSCORE Web Platform (Featured in CV)**:
+8. **💳 ZIMSCORE Web Platform (Featured in CV)**:
    - **Repository**: [`Eugene-maposa/zimscore-fintech`](https://github.com/Eugene-maposa/zimscore-fintech)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Vitest
    - **Overview**: Deployed to a Vercel domain, taking a credit scoring and risk evaluation solution from development into an online production environment.
 
-8. **🎓 NUST Tech Hub & Innovation Portal**:
+9. **🎓 NUST Tech Hub & Innovation Portal**:
    - **Repository**: [`maposaeugene16/nust-tech-hub`](https://github.com/maposaeugene16/nust-tech-hub)
    - **Stack**: TypeScript, React, Supabase, jsPDF, QR Scanner (`react-zxing`), Tailwind CSS
    - **Overview**: Campus technology directory with in-browser camera QR code verification and client-side PDF credential generation.
 
-9. **🛡️ Sentinel Node**:
+10. **🛡️ Sentinel Node**:
    - **Repository**: [`maposaeugene16/sentinel-node`](https://github.com/maposaeugene16/sentinel-node)
    - **Stack**: Node.js, TypeScript, Express, REST APIs
    - **Overview**: Lightweight backend systems health and endpoint uptime inspection utility.
