@@ -98,7 +98,7 @@ export const PORTFOLIO_DATA = {
       phones: ["+263 775 126 513", "+263 713 641 507"],
       address: "9148 Nkulumane 12, Bulawayo, Zimbabwe",
       pgpKeyId: "0x7E9A3F1C8B4D2E05",
-      cvPdfUrl: "/Eugene%20Maposa%20Application%20Pack.pdf",
+      cvPdfUrl: "/resume",
       whatsappUrl: "https://wa.me/263775126513?text=Hello%20Eugene%2C%20I%20reviewed%20your%20portfolio%20and%20CV%20and%20would%20like%20to%20connect.",
       smsUrl: "sms:+263775126513"
     }
@@ -548,7 +548,7 @@ export const PORTFOLIO_DATA = {
 
   terminalCommands: [
     { command: "help", description: "Display list of all executable commands" },
-    { command: "cv", description: "Print official CV overview, degree classification, and summary" },
+    { command: "cv", description: "Print official CV overview and open view-only Resume viewer" },
     { command: "skills", description: "Query Programming, Web & Database, and Technical Support competencies" },
     { command: "projects", description: "List live Vercel apps and verified GitHub repositories" },
     { command: "experience", description: "Display IBD Software Development Centre (NUST) track record" },

@@ -1,11 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2, TrendingUp, Mail, Phone, ExternalLink, FileText, Download, Trophy } from "lucide-react";
+import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2, TrendingUp, Mail, Phone, ExternalLink, FileText, Eye, Trophy } from "lucide-react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { soundFx } from "./SoundManager";
 
-export default function ExperienceTimeline() {
+export default function ExperienceTimeline({ onOpenResume }: { onOpenResume: () => void }) {
   const [sectionView, setSectionView] = useState<"experience" | "education" | "references">("experience");
 
   return (
@@ -71,18 +71,19 @@ export default function ExperienceTimeline() {
               NUST References ({PORTFOLIO_DATA.references.length})
             </button>
 
-            <a
-              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => soundFx.playSuccess()}
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playClick();
+                onOpenResume();
+              }}
               className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-mono bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500/25 font-bold transition-all shadow-sm shadow-cyan-500/10"
-              title="Download Complete Application Pack (CV + Transcript + Degree Certificate + Certifications)"
+              title="View Complete Application Pack (Read-Only)"
             >
               <FileText className="w-3.5 h-3.5 text-cyan-400" />
-              <span>Download CV Pack (PDF)</span>
-              <Download className="w-3 h-3 text-cyan-400" />
-            </a>
+              <span>View CV Pack (Read-Only)</span>
+              <Eye className="w-3 h-3 text-cyan-400" />
+            </button>
           </div>
         </div>
 

@@ -12,6 +12,7 @@ interface CommandPaletteProps {
   onScrollTo: (sectionId: string) => void;
   onToggleSound: () => void;
   isMuted: boolean;
+  onOpenResume: () => void;
 }
 
 export default function CommandPalette({
@@ -21,6 +22,7 @@ export default function CommandPalette({
   onScrollTo,
   onToggleSound,
   isMuted,
+  onOpenResume,
 }: CommandPaletteProps) {
   const [query, setQuery] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
@@ -28,12 +30,12 @@ export default function CommandPalette({
   const actions = [
     {
       id: "cv",
-      label: "Download Official CV & Application Pack (PDF)",
+      label: "View Official CV & Application Pack (Read-Only)",
       category: "Documents",
       icon: <FileText className="w-4 h-4 text-cyan-400" />,
       run: () => {
         onClose();
-        window.open(PORTFOLIO_DATA.profile.socials.cvPdfUrl, "_blank");
+        onOpenResume();
       },
     },
     {

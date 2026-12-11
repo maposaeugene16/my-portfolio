@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Terminal, Search, Volume2, VolumeX, Menu, X, Code2, Sparkles, Send, FileText, Download } from "lucide-react";
+import { Terminal, Search, Volume2, VolumeX, Menu, X, Code2, Sparkles, Send, FileText, Eye } from "lucide-react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { soundFx } from "./SoundManager";
 
@@ -11,6 +11,7 @@ interface NavbarProps {
   onToggleSound: () => void;
   isMuted: boolean;
   onOpenContact: () => void;
+  onOpenResume: () => void;
 }
 
 export default function Navbar({
@@ -19,6 +20,7 @@ export default function Navbar({
   onToggleSound,
   isMuted,
   onOpenContact,
+  onOpenResume,
 }: NavbarProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -87,19 +89,20 @@ export default function Navbar({
 
           {/* Utility Tools & Actions */}
           <div className="flex items-center gap-2.5">
-            {/* View / Download Official CV Application Pack */}
-            <a
-              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => soundFx.playSuccess()}
+            {/* View Official CV Application Pack (Read-Only) */}
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playClick();
+                onOpenResume();
+              }}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500/25 hover:text-white text-xs font-mono font-medium transition-all shadow-sm shadow-cyan-500/10"
-              title="View & Download Eugene Maposa's Official CV & Application Pack"
+              title="View Eugene Maposa's Official CV & Application Pack (Read-Only)"
             >
               <FileText className="w-3.5 h-3.5 text-cyan-400" />
-              <span className="font-semibold">CV / Application Pack</span>
-              <Download className="w-3 h-3 text-cyan-400 opacity-80" />
-            </a>
+              <span className="font-semibold">View CV / Pack</span>
+              <Eye className="w-3 h-3 text-cyan-400 opacity-80" />
+            </button>
 
             {/* Quick Command Palette Button */}
             <button
@@ -182,16 +185,18 @@ export default function Navbar({
             </a>
           ))}
           <div className="pt-2 border-t border-slate-800 space-y-2">
-            <a
-              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => soundFx.playSuccess()}
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playClick();
+                setMobileMenuOpen(false);
+                onOpenResume();
+              }}
               className="w-full py-2.5 px-3 rounded-lg bg-cyan-500/20 text-cyan-300 text-xs flex items-center justify-center gap-2 border border-cyan-500/40 font-semibold"
             >
-              <FileText className="w-4 h-4 text-cyan-400" /> View & Download CV (PDF)
-              <Download className="w-3.5 h-3.5" />
-            </a>
+              <FileText className="w-4 h-4 text-cyan-400" /> View CV &amp; Pack (Read-Only)
+              <Eye className="w-3.5 h-3.5" />
+            </button>
             <div className="flex gap-2">
               <button
                 onClick={() => {

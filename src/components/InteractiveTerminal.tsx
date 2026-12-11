@@ -15,9 +15,11 @@ interface CommandLog {
 export default function InteractiveTerminal({
   isOpen,
   onClose,
+  onOpenResume,
 }: {
   isOpen: boolean;
   onClose: () => void;
+  onOpenResume: () => void;
 }) {
   const [inputVal, setInputVal] = useState("");
   const [history, setHistory] = useState<string[]>([]);
@@ -108,8 +110,7 @@ export default function InteractiveTerminal({
 
       case "about":
       case "cv":
-      case "download":
-      case "download cv":
+      case "resume":
         outputContent = (
           <div className="space-y-2 py-1 text-xs font-mono text-slate-300">
             <p className="text-emerald-400 font-bold">Curriculum Vitae Profile — Eugene Maposa:</p>
@@ -119,18 +120,20 @@ export default function InteractiveTerminal({
               <p>🏛 Institution: {PORTFOLIO_DATA.profile.education.institution} ({PORTFOLIO_DATA.profile.education.grade})</p>
               <p>📜 Credits: {PORTFOLIO_DATA.profile.education.credits} • Certificate: {PORTFOLIO_DATA.profile.education.certificateNo}</p>
               <p>💼 Experience: {PORTFOLIO_DATA.experience[0].role} — {PORTFOLIO_DATA.experience[0].company} ({PORTFOLIO_DATA.experience[0].period})</p>
-              <p>🏆 Awards: 2x 1st Place in 2026 (ZIMSCORE — SME Business Indaba Hackathon & COYE Pitch Deck Challenge)</p>
+              <p>🏆 Awards: 2x 1st Place in 2026 (ZIMSCORE — SME Business Indaba Hackathon &amp; COYE Pitch Deck Challenge)</p>
               <p>🗣 Languages: {PORTFOLIO_DATA.profile.languages.join(", ")}</p>
             </div>
             <div className="pt-2">
-              <a
-                href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+              <button
+                type="button"
+                onClick={() => {
+                  soundFx.playClick();
+                  onOpenResume();
+                }}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-950/80 text-cyan-300 border border-cyan-700 hover:bg-cyan-900 transition-colors"
               >
-                <span>📄 Click to Download / View Complete Application Pack (PDF) ↗</span>
-              </a>
+                <span>🔒 Open Protected View-Only CV &amp; Application Pack</span>
+              </button>
             </div>
           </div>
         );

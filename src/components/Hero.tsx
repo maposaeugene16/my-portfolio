@@ -1,16 +1,17 @@
 "use client";
 
 import React, { useState } from "react";
-import { Terminal, ShieldCheck, ArrowRight, Download, Cpu, Play, Copy, Check, Sparkles, ExternalLink, FileText } from "lucide-react";
+import { Terminal, ShieldCheck, ArrowRight, Eye, Cpu, Play, Copy, Check, Sparkles, ExternalLink, FileText } from "lucide-react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { soundFx } from "./SoundManager";
 
 interface HeroProps {
   onOpenTerminal: () => void;
   onScrollTo: (id: string) => void;
+  onOpenResume: () => void;
 }
 
-export default function Hero({ onOpenTerminal, onScrollTo }: HeroProps) {
+export default function Hero({ onOpenTerminal, onScrollTo, onOpenResume }: HeroProps) {
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const copyEmail = () => {
@@ -78,18 +79,19 @@ export default function Hero({ onOpenTerminal, onScrollTo }: HeroProps) {
               <span>{copiedEmail ? "Copied Email!" : "Copy Email"}</span>
             </button>
 
-            <a
-              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => soundFx.playSuccess()}
+            <button
+              type="button"
+              onClick={() => {
+                soundFx.playClick();
+                onOpenResume();
+              }}
               className="flex items-center gap-2 px-5 py-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 font-mono text-sm border border-cyan-500/40 transition-all duration-200 hover:border-cyan-300 shadow-md shadow-cyan-500/10"
-              title="View & Download Official Application Pack (CV + NUST Transcript + Degree Certificate + Certifications)"
+              title="View Official Application Pack (Read-Only)"
             >
               <FileText className="w-4 h-4 text-cyan-400" />
-              <span>Download CV & Pack (PDF)</span>
-              <Download className="w-3.5 h-3.5 text-cyan-400" />
-            </a>
+              <span>View CV &amp; Pack (Read-Only)</span>
+              <Eye className="w-3.5 h-3.5 text-cyan-400" />
+            </button>
           </div>
 
           {/* System Metrics Strip */}

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Mail, Key, Github, Linkedin, Send, Copy, Check, Sparkles, MessageSquare, ShieldCheck, X, Phone, MapPin, AlertCircle, MessageCircle, FileText, Download } from "lucide-react";
+import { Mail, Key, Github, Linkedin, Send, Copy, Check, Sparkles, MessageSquare, ShieldCheck, X, Phone, MapPin, AlertCircle, MessageCircle, FileText, Eye } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { soundFx } from "./SoundManager";
@@ -20,9 +20,10 @@ const EMAILJS_PUBLIC_KEY  = "4inAsbq9OARhAgITD";
 interface ContactDrawerProps {
   isOpen: boolean;
   onClose: () => void;
+  onOpenResume: () => void;
 }
 
-export default function ContactDrawer({ isOpen, onClose }: ContactDrawerProps) {
+export default function ContactDrawer({ isOpen, onClose, onOpenResume }: ContactDrawerProps) {
   const [formData, setFormData] = useState({ name: "", email: "", subject: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
@@ -260,36 +261,31 @@ mQGNBF+8/eEBDADX7gL47Xo/yq64o0iX69d4l87SjS1W1Q3fX30xT9kR3m2L
                 </div>
               </div>
 
-              {/* Official Application Pack Download Banner */}
+              {/* Official Application Pack View-Only Banner */}
               <div className="p-4 rounded-xl bg-gradient-to-r from-cyan-950/60 to-slate-950 border border-cyan-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center shrink-0">
                     <FileText className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-[10px] text-cyan-400 font-bold block uppercase tracking-wider">OFFICIAL APPLICATION PACK</span>
-                    <span className="text-xs text-white font-bold block">Eugene Maposa — CV, Degree Certificate, Transcript & Certifications (PDF)</span>
+                    <span className="text-[10px] text-cyan-400 font-bold block uppercase tracking-wider">VIEW-ONLY APPLICATION PACK • DOWNLOADS DISABLED</span>
+                    <span className="text-xs text-white font-bold block">Eugene Maposa — CV, Degree Certificate, Transcript &amp; Certifications</span>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-2">
-                  <a
-                    href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-cyan-300 text-xs font-mono font-medium border border-cyan-500/30 flex items-center gap-1.5 transition-colors"
-                  >
-                    <span>View in Tab</span>
-                  </a>
-                  <a
-                    href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
-                    download="Eugene Maposa Application Pack.pdf"
-                    onClick={() => soundFx.playSuccess()}
+                <div className="flex items-center gap-2 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      soundFx.playClick();
+                      onClose();
+                      onOpenResume();
+                    }}
                     className="px-3.5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors shadow-md shadow-cyan-500/20"
                   >
-                    <Download className="w-3.5 h-3.5" />
-                    <span>Download</span>
-                  </a>
+                    <Eye className="w-3.5 h-3.5" />
+                    <span>View Read-Only</span>
+                  </button>
                 </div>
               </div>
 

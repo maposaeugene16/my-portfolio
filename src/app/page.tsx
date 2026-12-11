@@ -11,6 +11,7 @@ import ExperienceTimeline from "../components/ExperienceTimeline";
 import InteractiveTerminal from "../components/InteractiveTerminal";
 import CommandPalette from "../components/CommandPalette";
 import ContactDrawer from "../components/ContactDrawer";
+import ResumeViewerModal from "../components/ResumeViewerModal";
 import Footer from "../components/Footer";
 import { soundFx } from "../components/SoundManager";
 
@@ -18,6 +19,7 @@ export default function Home() {
   const [isTerminalOpen, setIsTerminalOpen] = useState(false);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [isContactOpen, setIsContactOpen] = useState(false);
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [isMuted, setIsMuted] = useState(false);
 
   useEffect(() => {
@@ -69,6 +71,7 @@ export default function Home() {
         onToggleSound={handleToggleSound}
         isMuted={isMuted}
         onOpenContact={() => setIsContactOpen(true)}
+        onOpenResume={() => setIsResumeOpen(true)}
       />
 
       {/* Main Content Layout */}
@@ -77,6 +80,7 @@ export default function Home() {
         <Hero
           onOpenTerminal={() => setIsTerminalOpen(true)}
           onScrollTo={scrollToSection}
+          onOpenResume={() => setIsResumeOpen(true)}
         />
 
         {/* Live Interactive Computer Science Labs */}
@@ -96,7 +100,7 @@ export default function Home() {
         <SkillsMatrix />
 
         {/* Experience Timeline */}
-        <ExperienceTimeline />
+        <ExperienceTimeline onOpenResume={() => setIsResumeOpen(true)} />
 
         {/* Interactive Contact Banner Section */}
         <section id="contact" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
@@ -144,6 +148,7 @@ export default function Home() {
       <InteractiveTerminal
         isOpen={isTerminalOpen}
         onClose={() => setIsTerminalOpen(false)}
+        onOpenResume={() => setIsResumeOpen(true)}
       />
 
       {/* Command Palette (Ctrl+K / Cmd+K) */}
@@ -154,12 +159,20 @@ export default function Home() {
         onScrollTo={scrollToSection}
         onToggleSound={handleToggleSound}
         isMuted={isMuted}
+        onOpenResume={() => setIsResumeOpen(true)}
       />
 
       {/* Contact Drawer Modal */}
       <ContactDrawer
         isOpen={isContactOpen}
         onClose={() => setIsContactOpen(false)}
+        onOpenResume={() => setIsResumeOpen(true)}
+      />
+
+      {/* Protected View-Only Resume Modal */}
+      <ResumeViewerModal
+        isOpen={isResumeOpen}
+        onClose={() => setIsResumeOpen(false)}
       />
     </div>
   );
