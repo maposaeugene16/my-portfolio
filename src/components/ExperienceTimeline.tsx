@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2, TrendingUp, Mail, Phone, ExternalLink, FileText, Download } from "lucide-react";
+import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2, TrendingUp, Mail, Phone, ExternalLink, FileText, Download, Trophy } from "lucide-react";
 import { PORTFOLIO_DATA } from "../data/portfolioData";
 import { soundFx } from "./SoundManager";
 
@@ -22,7 +22,7 @@ export default function ExperienceTimeline() {
               Experience, Education & References
             </h2>
             <p className="text-slate-400 text-base max-w-2xl mt-2">
-              Practical work experience at the NUST Technovation Centre, academic credentials, and official university referees.
+              Practical work experience at the NUST IBD Software Development Centre, 2026 innovation awards, academic credentials, and official university referees.
             </p>
           </div>
 
@@ -40,7 +40,7 @@ export default function ExperienceTimeline() {
               }`}
             >
               <Briefcase className="w-3.5 h-3.5" />
-              Experience (Technovation Centre)
+              Experience & Awards
             </button>
             <button
               onClick={() => {
@@ -72,12 +72,12 @@ export default function ExperienceTimeline() {
             </button>
 
             <a
-              href="/Eugene-Maposa-Application-Pack.pdf"
+              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundFx.playSuccess()}
               className="flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-mono bg-cyan-500/15 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-500/25 font-bold transition-all shadow-sm shadow-cyan-500/10"
-              title="Download Complete Application Pack (CV + Transcript + Degree Certificate)"
+              title="Download Complete Application Pack (CV + Transcript + Degree Certificate + Certifications)"
             >
               <FileText className="w-3.5 h-3.5 text-cyan-400" />
               <span>Download CV Pack (PDF)</span>
@@ -154,6 +154,46 @@ export default function ExperienceTimeline() {
                 </div>
               </div>
             ))}
+
+            {/* 2026 Awards & Achievements */}
+            <div className="glass-panel-elevated rounded-2xl p-6 sm:p-8 border border-amber-500/30 shadow-xl space-y-4">
+              <div className="flex items-center justify-between gap-3 pb-3 border-b border-slate-800">
+                <div className="flex items-center gap-2.5">
+                  <div className="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400">
+                    <Trophy className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <span className="text-[11px] font-mono text-amber-400 font-bold uppercase tracking-wider block">
+                      Verified CV Honours
+                    </span>
+                    <h3 className="text-lg font-bold text-white">Awards & Achievements (2026)</h3>
+                  </div>
+                </div>
+                <span className="px-2.5 py-1 rounded-full text-xs font-mono font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+                  2x 1st Place
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {PORTFOLIO_DATA.awards.map((award, aIdx) => (
+                  <div
+                    key={aIdx}
+                    className="p-4 rounded-xl bg-slate-950/80 border border-slate-800 hover:border-amber-500/40 transition-colors space-y-2"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-[11px] font-mono">
+                      <span className="text-amber-400 font-bold">{award.date}</span>
+                      <span className="px-2 py-0.5 rounded bg-emerald-950/80 text-emerald-300 border border-emerald-700/50">
+                        Project: {award.project}
+                      </span>
+                    </div>
+                    <h4 className="text-sm font-bold text-white leading-snug">{award.title}</h4>
+                    <p className="text-xs font-mono text-slate-400">
+                      {award.event} • {award.location}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         )}
 

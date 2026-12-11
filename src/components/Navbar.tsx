@@ -89,7 +89,7 @@ export default function Navbar({
           <div className="flex items-center gap-2.5">
             {/* View / Download Official CV Application Pack */}
             <a
-              href="/Eugene-Maposa-Application-Pack.pdf"
+              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundFx.playSuccess()}
@@ -183,7 +183,7 @@ export default function Navbar({
           ))}
           <div className="pt-2 border-t border-slate-800 space-y-2">
             <a
-              href="/Eugene-Maposa-Application-Pack.pdf"
+              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundFx.playSuccess()}

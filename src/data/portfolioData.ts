@@ -50,19 +50,27 @@ export interface Reference {
   email: string;
 }
 
+export interface AwardEntry {
+  title: string;
+  event: string;
+  location: string;
+  date: string;
+  project: string;
+}
+
 export const PORTFOLIO_DATA = {
   profile: {
     name: "Eugene Maposa",
     title: "Computer Science Graduate & Software Developer",
-    subheading: "B.Sc. (Hons) in Computer Science (Upper Second Division 2.1) from NUST with two years of practical experience at the Technovation Centre.",
-    summary: "Computer Science graduate with an Upper Second Division (2.1) honours degree from the National University of Science and Technology and two years of practical experience at the university’s Technovation Centre. Experienced in software development and laboratory technical support, with academic and certified training in web development, databases, algorithms, artificial intelligence and information security. Deployed a live web project and is developing additional software. Analytical, adaptable and committed to building reliable, user-focused systems.",
+    subheading: "B.Sc. (Hons) in Computer Science (Upper Second Class, 2.1) from NUST • Software Developer & Lab Technician at NUST IBD Software Development Centre • 2x 2026 1st-Place Innovation Award Winner.",
+    summary: "Computer Science graduate from the National University of Science and Technology (Upper Second Class, 2.1) with practical experience as a Software Developer and Lab Technician at the NUST IBD Software Development Centre. Skilled in building full-stack web applications, supporting laboratory and ICT users, and resolving hardware and software faults. Winner of two first-place innovation awards in 2026 for the ZIMSCORE platform. Reliable, disciplined and committed to continuous learning.",
     dob: "25 June 2000 (26 years)",
     nationality: "Zimbabwean",
     address: "9148 Nkulumane 12, Bulawayo, Zimbabwe",
     location: "9148 Nkulumane 12, Bulawayo, Zimbabwe",
-    status: "Available for Software Engineering & Developer Roles",
+    status: "Available Immediately • Software Engineering & Developer Roles",
     languages: ["English", "Shona", "Ndebele"],
-    interests: "Software development, web systems, data management, artificial intelligence and information security",
+    interests: "Software innovation, technology entrepreneurship, reading about emerging technologies, and mentoring fellow students",
     education: {
       degree: "B.Sc. Honours Degree in Computer Science",
       institution: "National University of Science and Technology (NUST)",
@@ -77,7 +85,7 @@ export const PORTFOLIO_DATA = {
     metrics: [
       { label: "Degree Division", value: "2.1 Honours" },
       { label: "NUST Credits", value: "496 Earned" },
-      { label: "Technovation Exp.", value: "2 Years" },
+      { label: "2026 Awards", value: "2x 1st Place" },
       { label: "A-Level CompSci", value: "Grade A" }
     ],
     socials: {
@@ -90,7 +98,7 @@ export const PORTFOLIO_DATA = {
       phones: ["+263 775 126 513", "+263 713 641 507"],
       address: "9148 Nkulumane 12, Bulawayo, Zimbabwe",
       pgpKeyId: "0x7E9A3F1C8B4D2E05",
-      cvPdfUrl: "/Eugene-Maposa-Application-Pack.pdf",
+      cvPdfUrl: "/Eugene%20Maposa%20Application%20Pack.pdf",
       whatsappUrl: "https://wa.me/263775126513?text=Hello%20Eugene%2C%20I%20reviewed%20your%20portfolio%20and%20CV%20and%20would%20like%20to%20connect.",
       smsUrl: "sms:+263775126513"
     }
@@ -98,54 +106,72 @@ export const PORTFOLIO_DATA = {
 
   technicalCompetencies: [
     {
-      name: "Software Development",
-      description: "Core programming languages, paradigms, and algorithmic foundations.",
+      name: "Programming & Software Engineering",
+      description: "Core programming languages, algorithmic foundations, and version control.",
       skills: [
-        { name: "JavaScript (ES6+)", context: "Primary language for frontend and backend web applications" },
-        { name: "Node.js & Express", context: "Certified training; backend RESTful API architecture and middleware" },
-        { name: "Software Engineering", context: "SDLC lifecycle, object-oriented design, testing, and clean code" },
-        { name: "Data Structures & Algorithms", context: "Design and analysis of algorithms, graph theory, time/space bounds" }
+        { name: "JavaScript, Python, Java & PHP", context: "Multi-language application development across web, backend, and enterprise systems" },
+        { name: "VB, SQL, HTML & CSS", context: "Structured query design, desktop/academic systems, and responsive UI markup" },
+        { name: "Data Structures & Algorithms", context: "Design and analysis of algorithms, graph theory, time/space bounds" },
+        { name: "Systems Analysis, Design & Git", context: "Requirements engineering, architectural modeling, and Git version control" }
       ]
     },
     {
-      name: "Web & Data",
-      description: "Full-stack web architecture, database design, and systems analysis.",
+      name: "Web & Database Systems",
+      description: "Full-stack web architecture, REST APIs, and enterprise data management.",
       skills: [
-        { name: "Backend Web Development", context: "Client-server architecture, API routing, asynchronous event handling" },
-        { name: "Database Systems", context: "Relational modeling, SQL queries, normalization, integrity constraints" },
-        { name: "Enterprise Data Management", context: "Storage management, data integrity, transactional workflows" },
-        { name: "Systems Analysis & Design", context: "Requirements engineering, architectural diagrams, user-focused systems" }
+        { name: "Node.js, Express & REST APIs", context: "Certified backend development; API routing, middleware, and server logic" },
+        { name: "Responsive Front-End Design", context: "Next.js 14, React, SvelteKit, TypeScript, and Tailwind CSS interfaces" },
+        { name: "Database Design & SQL", context: "Relational modeling, SQL queries, normalization, and integrity constraints" },
+        { name: "Enterprise Data Management", context: "Storage management, data integrity, and transactional workflows" }
       ]
     },
     {
-      name: "Computing Foundations",
-      description: "Theoretical, architectural, and security principles from NUST academic study.",
+      name: "Technical Support & AI Foundations",
+      description: "Laboratory systems engineering, AI certification, and security principles.",
       skills: [
-        { name: "Artificial Intelligence", context: "Machine learning fundamentals, search algorithms, heuristics" },
-        { name: "Cybersecurity & Auditing", context: "Information security principles, authentication, secure coding practices" },
-        { name: "Computer Networks", context: "OSI and TCP/IP models, routing protocols, socket programming" },
-        { name: "Operating Systems", context: "Process scheduling, concurrency, memory management, Linux systems" }
+        { name: "Software & Hardware Fault Diagnosis", context: "Software installation/configuration, hardware troubleshooting, and lab user support" },
+        { name: "Artificial Intelligence (Cisco Certified)", context: "Modern AI fundamentals, LLM prompting, chatbots, and tool-augmented workflows" },
+        { name: "Cybersecurity & Auditing", context: "Information security principles, authentication, RBAC, and confidentiality" },
+        { name: "Presentation, Pitching & Teamwork", context: "2x 1st-place hackathon/pitch awards, prototypes, and cross-functional collaboration" }
       ]
     }
   ],
 
   experience: [
     {
-      company: "Technovation Centre, National University of Science and Technology (NUST)",
+      company: "IBD Software Development Centre (Technovation Centre), NUST",
       role: "Software Developer & Lab Technician",
       location: "Bulawayo, Zimbabwe",
-      period: "2024 — 2026",
+      period: "2025 — Present",
       type: "Work Experience & Attachment",
       highlights: [
-        "Completed two full years of practical work experience, including the official university industrial attachment year.",
-        "Contributed actively to software development initiatives for university and community systems.",
-        "Provided dedicated laboratory technical support, hardware/software troubleshooting, and network maintenance for academic workstations.",
-        "Assisted students and faculty with technical setups, software deployment, and system diagnostics."
+        "Designed, developed and maintained web applications for Centre and university projects.",
+        "Provided day-to-day technical support to students, staff and innovators using the laboratory.",
+        "Installed, configured and updated software; diagnosed and resolved hardware and software faults.",
+        "Worked with the IBD innovation team on prototypes and project demonstrations.",
+        "Maintained laboratory equipment and kept accurate technical records."
       ],
-      technologies: ["JavaScript", "Node.js", "Express", "Database Systems", "Hardware/Software Lab Support", "Linux/Windows"],
-      metrics: ["2 Years Full Duration", "Attachment Year Completed", "Technovation Centre NUST"]
+      technologies: ["JavaScript", "Python", "PHP", "Node.js", "Express", "SQL", "Git", "Hardware/Software Diagnostics"],
+      metrics: ["2025 — Present", "NUST IBD Software Dev Centre", "Prototypes & Lab Support"]
     }
   ] as Experience[],
+
+  awards: [
+    {
+      title: "1st Place — SME Business Indaba 2026 Hackathon",
+      event: "SME Business Indaba 2026 Hackathon",
+      location: "NUST, Bulawayo",
+      date: "March 2026",
+      project: "ZIMSCORE"
+    },
+    {
+      title: "1st Place — COYE National Pitch Deck Challenge 2026",
+      event: "Confederation of Youth Entrepreneurs National Pitch Deck Challenge (Bulawayo Provincial Qualifiers)",
+      location: "Lupane State University",
+      date: "25 May 2026",
+      project: "ZIMSCORE"
+    }
+  ] as AwardEntry[],
 
   projects: [
     {
@@ -274,10 +300,35 @@ export const PORTFOLIO_DATA = {
       githubUrl: "https://github.com/maposaeugene16/jci-khumalo"
     },
     {
+      id: "iubn",
+      slug: "iubn-universities-business-network",
+      title: "IUBN — Universities Business Network",
+      tagline: "Global student entrepreneurship platform uniting AI-powered mentorship, webinars, e-commerce marketplace, sourcing, and equity fundraising.",
+      category: "Campus & Enterprise Systems",
+      featured: true,
+      status: "Live on Vercel",
+      badge: "Global Student Network",
+      liveUrl: "https://iubn-kb9x.vercel.app",
+      metrics: [
+        { label: "Deployment", value: "Vercel Live" },
+        { label: "Membership Tiers", value: "Basic / $20 / $50" },
+        { label: "Core Modules", value: "5 Platforms" }
+      ],
+      overview: "Full-stack global entrepreneurship platform built for the Universities Business Network (IUBN) to connect student entrepreneurs worldwide with mentorship, education, and venture tools. Integrates multi-tier membership plans (Basic, Premium, Enterprise), an interactive course player, webinar hub, AI-powered mentor matching & club chat, international supplier sourcing, e-commerce marketplace, equity fundraising tools, and an admin management panel.",
+      highlights: [
+        "Deployed live on Vercel with React, TypeScript, Vite, Tailwind CSS, and Supabase authentication & database",
+        "Five integrated business modules: Webinars, Mentorship & Club Formation, International Sourcing, E-Commerce Marketplace, and Equity Fundraising",
+        "Role-aware User Dashboard, Mentor Dashboard, and Admin Panel supporting Basic (Free), Premium ($20/mo), and Enterprise ($50/mo) tiers",
+        "Interactive CoursePlayer, ClubMembershipCard, ClubChat, and page-visit analytics tracking"
+      ],
+      techStack: ["TypeScript", "React", "Vite", "Supabase", "Tailwind CSS", "Radix UI", "Recharts", "Vercel"],
+      githubUrl: "https://github.com/maposaeugene16/iubn"
+    },
+    {
       id: "industry-hub",
       slug: "course-shop-industry-hub",
       title: "Course Shop & Industry Hub",
-      tagline: "NUST Final Year Project connecting coursework, practical student technical competencies, and industry placement.",
+      tagline: "NUST Final Year Project enabling the Ministry of SMEs to discover city businesses daily while empowering SMEs to advertise products.",
       category: "Campus & Enterprise Systems",
       featured: true,
       status: "Live on Vercel",
@@ -288,11 +339,11 @@ export const PORTFOLIO_DATA = {
         { label: "Deployment", value: "Vercel Live" },
         { label: "UI System", value: "Radix UI + Tailwind" }
       ],
-      overview: "Eugene's official NUST Computer Science Final Year Project. Designed to bridge university academic coursework with practical industry demands, allowing students to showcase verified skills and discover industry placement opportunities.",
+      overview: "Eugene's official NUST Computer Science Final Year Project (2026). Web-based system enabling the Ministry of SMEs to identify businesses in each city and what they provide daily, while allowing individual SMEs to advertise their products and connect academic competencies with industry demand.",
       highlights: [
         "Deployed live on Vercel domain with high-availability cloud hosting",
-        "Curated technical skill taxonomies aligned with NUST academic modules",
-        "Interactive course directory and partner project matching board",
+        "City-by-city SME directory enabling daily discovery of business offerings for the Ministry of SMEs",
+        "Product advertising & showcase workflows for individual SMEs alongside skill taxonomies",
         "Type-safe form schemas with Zod and responsive Radix UI component primitives"
       ],
       techStack: ["TypeScript", "React", "Vite", "Tailwind CSS", "Radix UI", "Zod", "Vercel"],
@@ -327,23 +378,23 @@ export const PORTFOLIO_DATA = {
       id: "zimscore",
       slug: "zimscore-web-platform",
       title: "ZIMSCORE Web Platform",
-      tagline: "Credit scoring and financial assessment web application deployed on Vercel.",
+      tagline: "Double 1st-place 2026 award-winning credit scoring and financial assessment web application deployed on Vercel.",
       category: "Fintech & Web Systems",
       featured: true,
       status: "Live on Vercel",
-      badge: "Selected Project on CV",
+      badge: "2x 1st-Place Winner (2026)",
       liveUrl: "https://zimscore-fintech.vercel.app",
       metrics: [
+        { label: "2026 Awards", value: "2x 1st Place" },
         { label: "Deployment", value: "Vercel Domain" },
-        { label: "Frontend", value: "React + Vite" },
         { label: "Testing", value: "Vitest Tested" }
       ],
-      overview: "Eugene's primary selected project featured in the official curriculum vitae. Deployed live to a Vercel domain, taking a credit scoring and risk evaluation solution directly from development into a high-availability online production environment.",
+      overview: "Eugene's flagship project featured on the official CV and winner of two first-place innovation awards in 2026: 1st Place at the SME Business Indaba 2026 Hackathon (NUST, March 2026) and 1st Place at the Confederation of Youth Entrepreneurs National Pitch Deck Challenge 2026 Bulawayo Provincial Qualifiers (Lupane State University, May 2026).",
       highlights: [
-        "Deployed to live online Vercel domain for public accessibility",
+        "Winner of 1st Place — SME Business Indaba 2026 Hackathon (NUST, Bulawayo) & 1st Place — COYE National Pitch Deck Challenge 2026",
+        "Deployed live on Vercel for public credit scoring and risk evaluation accessibility",
         "Modular architecture separating score calculation rules from visual presentation",
-        "Type-safe data flow using TypeScript and reactive state handling",
-        "Responsive, intuitive financial dashboards and risk metrics"
+        "Type-safe data flow using TypeScript, reactive state handling, and Vitest verification"
       ],
       techStack: ["TypeScript", "React", "Vite", "Tailwind CSS", "Vitest", "Vercel"],
       githubUrl: "https://github.com/maposaeugene16/zimscore-fintech"
@@ -431,6 +482,12 @@ export const PORTFOLIO_DATA = {
 
   certifications: [
     {
+      title: "Introduction to Modern AI",
+      issuer: "Cisco Networking Academy",
+      date: "8 December 2026",
+      description: "Certified student-level credential in AI & machine learning fundamentals, LLM prompting, multimodal image/text prompting, chatbots, and tool-augmented LLM workflows (web search & scraping)."
+    },
+    {
       title: "Backend Web Development using JavaScript, Node.js & Express",
       issuer: "Google Developer Student Clubs & Microsoft Learn Student Ambassadors (DevTown KIIT Chapter)",
       date: "April 2023",
@@ -492,11 +549,12 @@ export const PORTFOLIO_DATA = {
   terminalCommands: [
     { command: "help", description: "Display list of all executable commands" },
     { command: "cv", description: "Print official CV overview, degree classification, and summary" },
-    { command: "skills", description: "Query Software Development, Web & Data, and Computing Foundations" },
-    { command: "projects", description: "List ZIMSCORE (Vercel) and verified GitHub repositories" },
-    { command: "experience", description: "Display Technovation Centre (NUST) 2-year practical track record" },
+    { command: "skills", description: "Query Programming, Web & Database, and Technical Support competencies" },
+    { command: "projects", description: "List live Vercel apps and verified GitHub repositories" },
+    { command: "experience", description: "Display IBD Software Development Centre (NUST) track record" },
+    { command: "awards", description: "Display 2026 1st-place hackathon and pitch deck awards" },
     { command: "education", description: "Display NUST 2.1 Honours degree and ZIMSEC A-Level results" },
-    { command: "certs", description: "Display Google/Microsoft and Ministry certifications" },
+    { command: "certs", description: "Display Cisco Modern AI, Google/Microsoft, and Ministry certifications" },
     { command: "references", description: "Display NUST academic and professional referee contacts" },
     { command: "contact", description: "Display phone numbers, emails, and 9148 Nkulumane 12 address" },
     { command: "algo", description: "Run interactive algorithm benchmark simulation" },

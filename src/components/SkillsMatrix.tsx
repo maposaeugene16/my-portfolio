@@ -27,7 +27,7 @@ export default function SkillsMatrix() {
               Technical Competencies & Certifications
             </h2>
             <p className="text-slate-400 text-base max-w-2xl mt-2">
-              Academic training from NUST, practical experience at the Technovation Centre, and certified training in backend web development.
+              Academic training from NUST, practical experience at the IBD Software Development Centre, and certified training in Modern AI and backend web development.
             </p>
           </div>
 
@@ -157,7 +157,7 @@ export default function SkillsMatrix() {
               <div className="mt-8 pt-6 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-slate-400">
                 <div className="flex items-center gap-2">
                   <Shield className="w-4 h-4 text-emerald-400" />
-                  <span>Verified via NUST Academic Curriculum & Technovation Centre (2024–2026)</span>
+                  <span>Verified via NUST Academic Curriculum & IBD Software Development Centre (2025–Present)</span>
                 </div>
                 <div className="text-slate-500">
                   Languages: English, Shona, Ndebele
@@ -169,7 +169,7 @@ export default function SkillsMatrix() {
 
         {/* TAB 2: Professional Certifications */}
         {activeTab === "certifications" && (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {PORTFOLIO_DATA.certifications.map((cert, idx) => (
               <div
                 key={idx}

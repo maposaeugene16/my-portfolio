@@ -6,7 +6,7 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
 
 ## 👤 Candidate Profile & Summary (from CV)
 
-> **Computer Science graduate** with an Upper Second Division (2.1) honours degree from the **National University of Science and Technology (NUST)** and two years of practical experience at the university’s **Technovation Centre**. Experienced in software development and laboratory technical support, with academic and certified training in web development, databases, algorithms, artificial intelligence and information security. Deployed a live web project and is developing additional software. Analytical, adaptable and committed to building reliable, user-focused systems.
+> **Computer Science graduate** from the **National University of Science and Technology (NUST)** (Upper Second Class, 2.1) with practical experience as a **Software Developer and Lab Technician** at the **NUST IBD Software Development Centre**. Skilled in building full-stack web applications, supporting laboratory and ICT users, and resolving hardware and software faults. Winner of **two first-place innovation awards in 2026** for the **ZIMSCORE** platform. Reliable, disciplined and committed to continuous learning.
 
 - **Full Name**: Eugene Maposa
 - **Date of Birth**: 25 June 2000 (26 years)
@@ -15,7 +15,7 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
 - **Phone Numbers**: +263 775 126 513 / +263 713 641 507
 - **Email**: maposa.eugene16@gmail.com
 - **Languages**: English, Shona, Ndebele
-- **Professional Interests**: Software development, web systems, data management, artificial intelligence, and information security.
+- **Professional Interests**: Software innovation, technology entrepreneurship, reading about emerging technologies, and mentoring fellow students.
 
 ---
 
@@ -44,41 +44,46 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
 
 ## 💼 Professional Experience
 
-### Software Developer & Lab Technician | 2024 — 2026
-**Technovation Centre, National University of Science and Technology (NUST)**
-- Completed two full years of practical work experience, including the official university industrial attachment year.
-- Contributed to software development activities while providing laboratory technical support.
-- Configured, maintained, and troubleshot computing workstations, user access, and networking infrastructure.
+### Software Developer & Lab Technician | 2025 — Present
+**IBD Software Development Centre (Technovation Centre), National University of Science and Technology (NUST), Bulawayo**
+- Designed, developed and maintained web applications for Centre and university projects.
+- Provided day-to-day technical support to students, staff and innovators using the laboratory.
+- Installed, configured and updated software; diagnosed and resolved hardware and software faults.
+- Worked with the IBD innovation team on prototypes and project demonstrations.
+- Maintained laboratory equipment and kept accurate technical records.
+
+---
+
+## 🏆 Awards & Achievements (2026)
+
+1. **1st Place — SME Business Indaba 2026 Hackathon**, NUST, Bulawayo (March 2026) — **ZIMSCORE**
+2. **1st Place — Confederation of Youth Entrepreneurs National Pitch Deck Challenge 2026**, Bulawayo Provincial Qualifiers, Lupane State University (25 May 2026) — **ZIMSCORE**
 
 ---
 
 ## 🛠️ Technical Competencies (from CV)
 
-### 1. Software Development
-- JavaScript (ES6+)
-- Node.js & Express
-- Software engineering
-- Data structures & algorithms
+### 1. Programming & Software Engineering
+- JavaScript, Python, Java, PHP, VB, SQL, HTML & CSS
+- Systems analysis & design, data structures & algorithms, version control (Git)
 
-### 2. Web & Data
-- Backend web development
-- Database systems (Relational & SQL)
-- Enterprise data management
-- Systems analysis & design
+### 2. Web & Database Systems
+- Node.js, Express, REST APIs, responsive front-end design (Next.js, React, SvelteKit, Tailwind CSS)
+- Database design, SQL, enterprise data management
 
-### 3. Computing Foundations
-- Artificial intelligence
-- Cybersecurity & auditing
-- Computer networks (OSI/TCP-IP)
-- Operating systems (Linux/Windows)
+### 3. Technical Support & AI Foundations
+- Software installation & configuration, hardware & software fault diagnosis, user support
+- Artificial Intelligence (Cisco Certified), cybersecurity & auditing, presentation & pitching
 
 ---
 
 ## 📜 Professional Training & Certifications
 
-1. **Backend Web Development using JavaScript, Node.js & Express** (April 2023)
+1. **Introduction to Modern AI** (8 December 2026)
+   - Certified by **Cisco Networking Academy**.
+2. **Backend Web Development using JavaScript, Node.js & Express** (April 2023)
    - Certified by **Google Developer Student Clubs (GDSC)** and **Microsoft Learn Student Ambassadors (MLSA)** with DevTown KIIT Chapter.
-2. **National Foundation Certificate — Computer Operations and Packages** (Awarded 31 December 2018)
+3. **National Foundation Certificate — Computer Operations and Packages** (Awarded 31 December 2018)
    - Certified by the **Ministry of Higher and Tertiary Education, Science and Technology Development**.
 
 ---
@@ -115,29 +120,36 @@ A modern, high-performance web portfolio developed with **Next.js 14**, **TypeSc
    - **Stack**: Svelte 5, SvelteKit, TypeScript, Tailwind CSS v4, SQLite, Vercel
    - **Overview**: Local chapter web portal, member hub, and role-based admin operations platform for JCI Khumalo (Bulawayo, Zimbabwe) built to JCI Brand Guidelines v1.4.
 
-6. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
+6. **🌐 IUBN — Universities Business Network**:
+   - **Live Deployment**: [iubn-kb9x.vercel.app](https://iubn-kb9x.vercel.app)
+   - **Repository**: [`maposaeugene16/iubn`](https://github.com/maposaeugene16/iubn)
+   - **Stack**: TypeScript, React, Vite, Supabase, Tailwind CSS, Radix UI, Recharts, Vercel
+   - **Overview**: Global student entrepreneurship platform connecting university founders with webinars, AI-powered mentorship & clubs, international sourcing, an e-commerce marketplace, and equity fundraising across Basic/Premium/Enterprise tiers.
+
+7. **🏢 Course Shop & Industry Hub (NUST Final Year Project)**:
    - **Live Deployment**: [course-shop-industry-hub-5tdz.vercel.app](https://course-shop-industry-hub-5tdz.vercel.app)
    - **Repository**: [`Eugene-maposa/course-shop-industry-hub`](https://github.com/Eugene-maposa/course-shop-industry-hub) (and `maposaeugene16/industry-hub`)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Radix UI, Zod schema validation
-   - **Overview**: Eugene's official NUST Computer Science Final Year Project, bridging academic coursework with practical technical competencies and industry placement.
+   - **Overview**: Eugene's official NUST Computer Science Final Year Project (2026), enabling the Ministry of SMEs to identify city businesses daily while allowing SMEs to advertise their products.
 
-7. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
+8. **📍 CityCasualLink & Maps JobLink (Hackathon Solution)**:
    - **Live Deployment**: [citycasuallink-au82.vercel.app](https://citycasuallink-au82.vercel.app)
    - **Repository**: [`maposaeugene16/citycasuallink`](https://github.com/maposaeugene16/citycasuallink) (and `Eugene-maposa/maps-joblink`)
    - **Stack**: TypeScript, React, LiveKit WebRTC, Leaflet Maps, Supabase, Tailwind CSS
    - **Overview**: Real-time casual employment routing and video interview web platform with turn-by-turn route planning and low-latency audio/video calling.
 
-8. **💳 ZIMSCORE Web Platform (Featured in CV)**:
-   - **Repository**: [`Eugene-maposa/zimscore-fintech`](https://github.com/Eugene-maposa/zimscore-fintech)
+9. **💳 ZIMSCORE Web Platform (Featured in CV — 2x 1st-Place 2026 Winner)**:
+   - **Live Deployment**: [zimscore-fintech.vercel.app](https://zimscore-fintech.vercel.app)
+   - **Repository**: [`maposaeugene16/zimscore-fintech`](https://github.com/maposaeugene16/zimscore-fintech)
    - **Stack**: React, TypeScript, Vite, Tailwind CSS, Vitest
-   - **Overview**: Deployed to a Vercel domain, taking a credit scoring and risk evaluation solution from development into an online production environment.
+   - **Overview**: Credit scoring and risk evaluation web platform; winner of 1st Place at the SME Business Indaba 2026 Hackathon and 1st Place at the COYE National Pitch Deck Challenge 2026 (Bulawayo Provincial Qualifiers).
 
-9. **🎓 NUST Tech Hub & Innovation Portal**:
-   - **Repository**: [`maposaeugene16/nust-tech-hub`](https://github.com/maposaeugene16/nust-tech-hub)
-   - **Stack**: TypeScript, React, Supabase, jsPDF, QR Scanner (`react-zxing`), Tailwind CSS
-   - **Overview**: Campus technology directory with in-browser camera QR code verification and client-side PDF credential generation.
+10. **🎓 NUST Tech Hub & Innovation Portal**:
+    - **Repository**: [`maposaeugene16/nust-tech-hub`](https://github.com/maposaeugene16/nust-tech-hub)
+    - **Stack**: TypeScript, React, Supabase, jsPDF, QR Scanner (`react-zxing`), Tailwind CSS
+    - **Overview**: Campus technology directory with in-browser camera QR code verification and client-side PDF credential generation.
 
-10. **🛡️ Sentinel Node**:
+11. **🛡️ Sentinel Node**:
    - **Repository**: [`maposaeugene16/sentinel-node`](https://github.com/maposaeugene16/sentinel-node)
    - **Stack**: Node.js, TypeScript, Express, REST APIs
    - **Overview**: Lightweight backend systems health and endpoint uptime inspection utility.

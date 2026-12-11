@@ -33,7 +33,7 @@ export default function CommandPalette({
       icon: <FileText className="w-4 h-4 text-cyan-400" />,
       run: () => {
         onClose();
-        window.open("/Eugene-Maposa-Application-Pack.pdf", "_blank");
+        window.open(PORTFOLIO_DATA.profile.socials.cvPdfUrl, "_blank");
       },
     },
     {

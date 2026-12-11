@@ -118,12 +118,13 @@ export default function InteractiveTerminal({
               <p>🎓 Degree: {PORTFOLIO_DATA.profile.education.degree}</p>
               <p>🏛 Institution: {PORTFOLIO_DATA.profile.education.institution} ({PORTFOLIO_DATA.profile.education.grade})</p>
               <p>📜 Credits: {PORTFOLIO_DATA.profile.education.credits} • Certificate: {PORTFOLIO_DATA.profile.education.certificateNo}</p>
-              <p>💼 Practical Experience: Technovation Centre, NUST (2 Years: 2024–2026)</p>
+              <p>💼 Experience: {PORTFOLIO_DATA.experience[0].role} — {PORTFOLIO_DATA.experience[0].company} ({PORTFOLIO_DATA.experience[0].period})</p>
+              <p>🏆 Awards: 2x 1st Place in 2026 (ZIMSCORE — SME Business Indaba Hackathon & COYE Pitch Deck Challenge)</p>
               <p>🗣 Languages: {PORTFOLIO_DATA.profile.languages.join(", ")}</p>
             </div>
             <div className="pt-2">
               <a
-                href="/Eugene-Maposa-Application-Pack.pdf"
+                href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-950/80 text-cyan-300 border border-cyan-700 hover:bg-cyan-900 transition-colors"
@@ -168,6 +169,21 @@ export default function InteractiveTerminal({
                     <li key={hIdx}>• {h}</li>
                   ))}
                 </ul>
+              </div>
+            ))}
+          </div>
+        );
+        break;
+
+      case "awards":
+        outputContent = (
+          <div className="space-y-2 py-1 text-xs font-mono">
+            <p className="text-emerald-400 font-bold">2026 Awards & Achievements (from CV):</p>
+            {PORTFOLIO_DATA.awards.map((award, idx) => (
+              <div key={idx} className="border-l-2 border-amber-500 pl-3">
+                <p className="text-amber-300 font-bold">🏆 {award.title}</p>
+                <p className="text-slate-400 text-[11px]">{award.event} • {award.location} ({award.date})</p>
+                <p className="text-emerald-400 text-[10px]">Project: {award.project}</p>
               </div>
             ))}
           </div>
@@ -463,7 +479,7 @@ export default function InteractiveTerminal({
         <div className="px-4 py-2 bg-slate-900 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono text-slate-400">
           <div className="flex items-center gap-1.5 overflow-x-auto">
             <span>Quick:</span>
-            {["help", "neofetch", "skills", "projects", "algo", "sudo hire", "clear"].map((q) => (
+            {["help", "neofetch", "skills", "projects", "awards", "algo", "sudo hire", "clear"].map((q) => (
               <button
                 key={q}
                 onClick={() => executeCommand(q)}

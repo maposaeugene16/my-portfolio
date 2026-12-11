@@ -3,11 +3,12 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Eugene Maposa | Computer Science Graduate & Software Developer",
-  description: "Computer Science graduate with an Upper Second Division (2.1) honours degree from the National University of Science and Technology (NUST) and two years of practical experience at the Technovation Centre.",
+  description: "Computer Science graduate from the National University of Science and Technology (Upper Second Class, 2.1) and Software Developer & Lab Technician at the NUST IBD Software Development Centre. Winner of two 1st-place 2026 innovation awards for ZIMSCORE.",
   keywords: [
     "Eugene Maposa",
     "Computer Science Graduate",
     "NUST Bulawayo",
+    "IBD Software Development Centre",
     "Technovation Centre",
     "Zimscore",
     "Software Developer Zimbabwe",
@@ -17,15 +18,15 @@ export const metadata: Metadata = {
   authors: [{ name: "Eugene Maposa" }],
   openGraph: {
     title: "Eugene Maposa | Computer Science Graduate & Software Developer",
-    description: "Portfolio of Eugene Maposa — B.Sc. Honours Computer Science (2.1, 496 credits) from NUST, featuring the ZIMSCORE platform, Technovation Centre experience, and full-stack software projects.",
-    url: "https://eugenemaposa.dev",
+    description: "Portfolio of Eugene Maposa — B.Sc. Honours Computer Science (2.1, 496 credits) from NUST, 2x 2026 1st-place award winner (ZIMSCORE), IBD Software Development Centre experience, and full-stack software projects.",
+    url: "https://my-portfolio-nine-kappa-40.vercel.app",
     siteName: "Eugene Maposa Portfolio",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Eugene Maposa | Computer Science Graduate & Software Developer",
-    description: "B.Sc. Honours in Computer Science (2.1) from NUST. Software developer with 2 years practical experience at the Technovation Centre.",
+    description: "B.Sc. Honours in Computer Science (2.1) from NUST. Software Developer & Lab Technician at NUST IBD Software Development Centre & 2x 2026 1st-place innovation award winner.",
   },
 };
 

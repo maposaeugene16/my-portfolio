@@ -79,12 +79,12 @@ export default function Hero({ onOpenTerminal, onScrollTo }: HeroProps) {
             </button>
 
             <a
-              href="/Eugene-Maposa-Application-Pack.pdf"
+              href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => soundFx.playSuccess()}
               className="flex items-center gap-2 px-5 py-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 text-cyan-300 font-mono text-sm border border-cyan-500/40 transition-all duration-200 hover:border-cyan-300 shadow-md shadow-cyan-500/10"
-              title="View & Download Official Application Pack (CV + NUST Transcript + Degree Certificate)"
+              title="View & Download Official Application Pack (CV + NUST Transcript + Degree Certificate + Certifications)"
             >
               <FileText className="w-4 h-4 text-cyan-400" />
               <span>Download CV & Pack (PDF)</span>

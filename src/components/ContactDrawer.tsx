@@ -268,13 +268,13 @@ mQGNBF+8/eEBDADX7gL47Xo/yq64o0iX69d4l87SjS1W1Q3fX30xT9kR3m2L
                   </div>
                   <div>
                     <span className="text-[10px] text-cyan-400 font-bold block uppercase tracking-wider">OFFICIAL APPLICATION PACK</span>
-                    <span className="text-xs text-white font-bold block">Eugene Maposa — CV, Degree Certificate & Transcript (PDF)</span>
+                    <span className="text-xs text-white font-bold block">Eugene Maposa — CV, Degree Certificate, Transcript & Certifications (PDF)</span>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-2">
                   <a
-                    href="/Eugene-Maposa-Application-Pack.pdf"
+                    href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-cyan-300 text-xs font-mono font-medium border border-cyan-500/30 flex items-center gap-1.5 transition-colors"
@@ -282,8 +282,8 @@ mQGNBF+8/eEBDADX7gL47Xo/yq64o0iX69d4l87SjS1W1Q3fX30xT9kR3m2L
                     <span>View in Tab</span>
                   </a>
                   <a
-                    href="/Eugene-Maposa-Application-Pack.pdf"
-                    download="Eugene-Maposa-Application-Pack.pdf"
+                    href={PORTFOLIO_DATA.profile.socials.cvPdfUrl}
+                    download="Eugene Maposa Application Pack.pdf"
                     onClick={() => soundFx.playSuccess()}
                     className="px-3.5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 text-xs font-mono font-bold flex items-center gap-1.5 transition-colors shadow-md shadow-cyan-500/20"
                   >
